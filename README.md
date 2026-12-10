@@ -9,3 +9,13 @@ The **Cloud Campus Ideas Hub** is a cloud-based collaborative web platform desig
 * **Community Upvoting & Discussion:** Campus members can upvote high-impact ideas and leave constructive feedback to refine proposals collaboratively.
 * **Real-Time Status Tracking:** Transparent workflow stages (*Submitted*, *Under Review*, *Approved*, *In Progress*) keep contributors updated on administrative decisions.
 * **Cloud Accessibility & Scalability:** Hosted on cloud infrastructure to ensure reliable 24/7 access across desktop and mobile browsers without local installation.
+
+## Target Users
+- **Students and Aspiring Entrepreneurs:** Individuals looking for practical project ideas, inspiration, and a space to validate concepts early.
+- **Developers, Designers, and Creators:** Builders seeking collaborators, diverse perspectives, or real-world problems to solve.
+- **Mentors and Community Members:** Experienced professionals and contributors who want to share feedback, resources, and guidance.
+
+## Benefits
+- **Idea Sharing:** Provides a structured, accessible place to post, organize, and discover fresh project ideas.
+- **Collaboration:** Helps connect people with complementary skills so ideas can move from concept to execution.
+- **Community Feedback:** Enables creators to refine their ideas through constructive critiques, suggestions, and discussions.
